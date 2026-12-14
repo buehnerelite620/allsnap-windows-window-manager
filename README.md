@@ -1,0 +1,1 @@
+# allsnap-windows-window-manager
